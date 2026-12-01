@@ -9,8 +9,21 @@ I'm a third year Data Science student at Simon Fraser University (Vancouver, BC)
 **ML:** scikit-learn · Random Forest · Logistic Regression · K-Means  
 **Web & Deployment:** Flask · Streamlit · GitHub Actions (CI/CD)  
 **Databases:** MySQL · SQLite  
+**Cloud:** AWS (Amazon Redshift)  
 **Visualization:** Tableau · Matplotlib · Seaborn  
-**Tools:** Git · GitHub · VS Code · RStudio · Jupyter 
+**Tools:** Git · GitHub · VS Code · RStudio · Jupyter · Tableau REST API  
+**AI Tools:** Claude Code · OpenAI Codex  
+
+---
+
+## Experience
+
+### 💼 Samsung Electronics Canada
+**Data Analyst Co-op · Vancouver, BC · September 2026 to Present**  
+- Optimized Tableau REST API data retrieval by applying targeted filters to API requests, reducing dashboard data load times by 10x
+- Automating recurring data and reporting workflows using AI-assisted development tools (Claude Code, Codex)
+- Writing SQL queries against Amazon Redshift (AWS) to extract and transform data for business reporting
+- Building and maintaining Tableau dashboards that support operational decision-making
 
 ---
 
@@ -56,6 +69,10 @@ Designed a 9-table MySQL database for a sports scouting platform. Led all docume
 
 ## What I'm currently working on
 Deepening my Python and SQL skills through real projects using public datasets. Always looking for meaningful problems worth solving.
+
+- 💼 Working as a Data Analyst Co-op at Samsung Electronics Canada
+- 🧩 Practicing data structures and algorithms in Python
+- 🤖 Using AI-assisted development tools to automate everyday data workflows
 
 ---
 
