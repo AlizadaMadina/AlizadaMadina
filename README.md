@@ -11,7 +11,7 @@ I'm a third year Data Science student at Simon Fraser University (Vancouver, BC)
 **Databases:** MySQL · SQLite  
 **Cloud:** AWS (Amazon Redshift)  
 **Visualization:** Tableau · Matplotlib · Seaborn  
-**Tools:** Git · GitHub · VS Code · RStudio · Jupyter · Tableau REST API  
+**Tools:** Git · GitHub · VS Code · RStudio · Jupyter · Tableau  
 **AI Tools:** Claude Code · OpenAI Codex  
 
 ---
