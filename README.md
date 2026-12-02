@@ -19,13 +19,6 @@ I'm a third year Data Science student at Simon Fraser University (Vancouver, BC)
 ## Experience
 
 ### Samsung Electronics Canada
-**Data Analyst Co-op · Vancouver, BC · September 2026 - Present**  
-- Optimized Tableau REST API data retrieval by applying targeted filters to API requests, reducing dashboard data load times by 10x
-- Automating recurring data and reporting workflows using AI-assisted development tools (Claude Code, Codex)
-- Writing SQL queries against Amazon Redshift (AWS) to extract and transform data for business reporting
-- Building and maintaining Tableau dashboards that support operational decision-making
-
-### Samsung Electronics Canada
 **Data Analyst Co-op · Vancouver, BC · September 2026 - Present** 
 - Productionized an ad-hoc analysis into the Samsung Knox REST API dashboard, classifying 150+ endpoints with regex
 - Pushed filters down to the Amazon Redshift data source so rows are filtered before Tableau, with exact reconciliation
