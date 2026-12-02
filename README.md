@@ -25,6 +25,14 @@ I'm a third year Data Science student at Simon Fraser University (Vancouver, BC)
 - Writing SQL queries against Amazon Redshift (AWS) to extract and transform data for business reporting
 - Building and maintaining Tableau dashboards that support operational decision-making
 
+### Samsung Electronics Canada
+**Data Analyst Co-op · Vancouver, BC · September 2026 - Present** 
+- Productionized an ad-hoc analysis into the Samsung Knox REST API dashboard, classifying 150+ endpoints with regex
+- Pushed filters down to the Amazon Redshift data source so rows are filtered before Tableau, with exact reconciliation
+- Shipped the new extract as a separate data source instead of editing one shared by 40 workbooks, with a rollback plan
+- Debugged a 79x overcount in device totals caused by summing 2 years of monthly snapshots, then fixed and reconciled it
+- Automated repetitive analytics tasks with reusable Claude Code skills, making the work faster and more consistent
+
 ---
 
 ## My Projects
